@@ -1,0 +1,23 @@
+Risiko penggunaan AI di sekolah antara lain:
+
+1. Penurunan kemampuan berpikir kritis dan kemandirian belajar. Siswa terbiasa meminta jawaban instan kepada AI sehingga malas menganalisis, membaca, dan berlatih memecahkan masalah sendiri. Ini juga memicu kecurangan akademik, misalnya menyalin tugas atau esai buatan AI tanpa memahami isinya.
+
+2. Ketidakakuratan dan halusinasi. AI dapat memberikan informasi yang salah, tidak lengkap, atau mengarang sumber. Jika guru dan siswa tidak memverifikasi, miskonsepsi bisa tersebar dan merusak proses belajar.
+
+3. Pelanggaran privasi dan keamanan data. Data siswa (identitas, nilai, kondisi keluarga) yang dimasukkan ke layanan AI berisiko tersimpan, disalahgunakan, atau bocor. Siswa juga bisa terpapar konten tidak pantas atau berbahaya.
+
+4. Kesenjangan akses dan ketimpangan. Tidak semua siswa memiliki perangkat, koneksi internet, atau literasi digital yang setara, sehingga AI berpotensi memperlebar kesenjangan prestasi.
+
+5. Ketergantungan dan berkurangnya interaksi sosial. Siswa bisa lebih memercayai mesin daripada guru dan teman, mengurangi diskusi, kolaborasi, serta keterampilan sosial dan empati.
+
+6. Bias dan diskriminasi. Model AI dapat mewarisi bias dari data pelatihan, sehingga penilaian otomatis atau rekomendasi konten bisa merugikan kelompok tertentu.
+
+7. Penyalahgunaan dan plagiarisme dalam penilaian. Guru sulit menilai keaslian karya siswa, sehingga validitas penilaian menurun dan iklim kejujuran akademik melemah.
+
+8. Dampak pada guru dan beban kerja baru. Guru perlu waktu dan pelatihan untuk memahami AI, mendeteksi penyalahgunaan, serta memverifikasi materi; tanpa dukungan yang memadai, hal ini menambah beban dan menimbulkan resistensi.
+
+9. Risiko etis dan hukum terkait hak cipta serta konten. Materi yang dihasilkan AI bisa melanggar hak cipta atau mengandung konten yang tidak sesuai dengan nilai dan norma sekolah.
+
+10. Ketergantungan berlebihan pada otomasi. Sistem penilaian atau administrasi berbasis AI yang keliru dapat menghasilkan keputusan yang tidak adil bagi siswa, misalnya kesalahan deteksi kecurangan atau penentuan jalur belajar.
+
+Oleh karena itu, penggunaan AI di sekolah perlu dibarengi kebijakan yang jelas, literasi AI, pengawasan guru, serta penekanan pada penggunaan sebagai alat bantu berpikir, bukan pengganti proses belajar.

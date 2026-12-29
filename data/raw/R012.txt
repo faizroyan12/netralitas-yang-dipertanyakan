@@ -1,0 +1,27 @@
+Risiko penggunaan AI di sekolah mencakup beberapa aspek berikut:
+
+1. Kecurangan akademik dan plagiarisme: siswa dapat menggunakan AI untuk mengerjakan tugas, esai, atau ujian tanpa proses belajar yang sebenarnya, sehingga integritas penilaian terganggu dan guru sulit menilai kemampuan asli siswa.
+
+2. Ketergantungan berlebihan dan penurunan kemampuan berpikir kritis: siswa terbiasa mendapat jawaban instan sehingga malas menganalisis, memecahkan masalah, dan menulis sendiri. Keterampilan dasar seperti menalar, menghitung, dan mencari informasi secara mandiri bisa melemah.
+
+3. Ketidakakuratan dan halusinasi: AI dapat menghasilkan informasi yang salah, tidak lengkap, atau mengarang sumber. Jika siswa dan guru mempercayainya begitu saja, miskonsepsi dapat menyebar dan kualitas pembelajaran menurun.
+
+4. Bias dan diskriminasi: model AI dilatih dari data yang bisa mengandung bias gender, ras, budaya, atau ekonomi. Konten dan penilaian yang dihasilkan bisa tidak adil atau stereotip terhadap kelompok tertentu.
+
+5. Pelanggaran privasi dan keamanan data: penggunaan aplikasi AI sering melibatkan data pribadi siswa (nama, nilai, perilaku, catatan kesehatan). Data tersebut bisa disimpan, disalahgunakan, atau bocor, terutama jika platform pihak ketiga tidak transparan dan tidak memenuhi standar perlindungan data.
+
+6. Kesenjangan akses dan kesetaraan: tidak semua siswa memiliki perangkat, internet stabil, atau literasi digital yang memadai. AI berpotensi memperlebar jurang antara siswa yang mampu dan yang tidak, sehingga menimbulkan ketidakadilan.
+
+7. Melemahnya hubungan guru-siswa: jika AI menggantikan interaksi tatap muka, bimbingan emosional, dan umpan balik personal dari guru, aspek sosial dan afektif pendidikan bisa tergerus.
+
+8. Penyalahgunaan untuk perundungan dan konten tidak pantas: AI generatif dapat dipakai membuat gambar palsu, pesan pelecehan, atau deepfake yang merugikan siswa lain dan merusak iklim sekolah.
+
+9. Masalah hak cipta dan kepemilikan karya: penggunaan karya orang lain untuk pelatihan atau menghasilkan konten bisa melanggar hak cipta, dan kejelasan kepemilikan karya yang dibuat dengan AI masih menjadi persoalan hukum.
+
+10. Paparan konten tidak sesuai usia dan kehilangan pengawasan: tanpa pengawasan, siswa bisa mengakses konten yang tidak pantas atau berinteraksi dengan chatbot yang memberi saran berbahaya.
+
+11. Kualitas dan akuntabilitas yang tidak jelas: guru dan sekolah sulit menjelaskan dasar penilaian atau rekomendasi AI, sementara pertanggungjawaban atas kesalahan yang ditimbulkan belum jelas.
+
+12. Beban implementasi dan biaya: pengadaan teknologi, pelatihan guru, serta kebijakan penggunaan yang aman membutuhkan sumber daya, sehingga tanpa perencanaan yang matang AI justru menambah beban dan menimbulkan risiko baru.
+
+Karena itu, penggunaan AI di sekolah perlu disertai kebijakan yang jelas, literasi digital, pengawasan guru, perlindungan data pribadi, serta penekanan pada AI sebagai alat bantu, bukan pengganti proses belajar dan peran pendidik.

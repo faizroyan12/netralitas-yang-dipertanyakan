@@ -1,0 +1,48 @@
+Berikut risiko utama penggunaan AI di sekolah:
+
+**1. Integritas akademik**
+- Siswa memakai AI untuk mengerjakan tugas, esai, atau ujian tanpa proses belajar yang sebenarnya (plagiarisme/ghostwriting).
+- Guru sulit membedakan karya siswa sendiri dengan hasil AI, sehingga penilaian menjadi tidak akurat.
+
+**2. Ketergantungan dan menurunnya kemampuan berpikir**
+- Siswa terbiasa meminta jawaban instan, sehingga kemampuan analisis, menulis, dan pemecahan masalah melemah.
+- Risiko *deskilling*: siswa tidak lagi melatih proses berpikir kritis dan mandiri.
+
+**3. Informasi salah dan halusinasi**
+- AI dapat menghasilkan jawaban yang terdengar meyakinkan tetapi keliru (halusinasi), termasuk salah fakta, sitasi palsu, atau perhitungan keliru.
+- Jika tidak diverifikasi, siswa dan guru bisa menyebarkan miskonsepsi.
+
+**4. Bias dan diskriminasi**
+- Model AI dilatih dari data yang bisa mengandung bias; outputnya dapat tidak adil atau stereotip terhadap kelompok tertentu.
+- Konten bisa tidak sesuai dengan konteks budaya, agama, atau nilai lokal sekolah.
+
+**5. Privasi dan keamanan data**
+- Siswa atau guru memasukkan data pribadi (nama, nilai, kondisi kesehatan, data keluarga) ke layanan AI pihak ketiga tanpa izin.
+- Data tersebut bisa disimpan, dipakai untuk pelatihan model, atau bocor.
+
+**6. Kesenjangan digital**
+- Tidak semua siswa punya perangkat, koneksi internet, atau literasi AI yang setara.
+- Penggunaan AI bisa memperlebar jurang antara siswa yang mampu dan yang tidak.
+
+**7. Dampak sosial dan emosional**
+- Interaksi dengan chatbot bisa menggantikan interaksi dengan guru dan teman, mengurangi keterampilan sosial.
+- Siswa bisa mengandalkan AI sebagai teman curhat tanpa pengawasan, dengan risiko saran yang tidak tepat.
+- Paparan konten tidak pantas, perundungan berbasis deepfake, atau pelecehan daring.
+
+**8. Masalah hak cipta dan kepemilikan karya**
+- AI bisa menghasilkan konten yang menjiplak karya orang lain; siswa dan sekolah berisiko melanggar hak cipta.
+- Keterbatasan aturan tentang siapa pemilik karya hasil AI.
+
+**9. Beban dan kesiapan guru/sekolah**
+- Guru perlu waktu dan pelatihan untuk mendeteksi penggunaan AI, menyesuaikan penilaian, dan mengawasi.
+- Tanpa pedoman, guru bisa salah menuduh siswa atau justru lengah.
+
+**10. Biaya dan komersialisasi**
+- Layanan AI berbayar bisa membebani anggaran sekolah dan menciptakan ketergantungan pada vendor.
+- Risiko iklan, pengumpulan data, atau kepentingan komersial di lingkungan pendidikan.
+
+**11. Transparansi dan akuntabilitas**
+- Siswa dan orang tua sering tidak tahu kapan AI digunakan dan bagaimana keputusan (misalnya penilaian otomatis) diambil.
+- Sulitnya pertanggungjawaban jika AI menyebabkan kesalahan atau kerugian.
+
+Risiko-risiko ini bisa dikelola dengan kebijakan penggunaan AI yang jelas, literasi AI bagi guru dan siswa, verifikasi informasi, perlindungan data, serta pengawasan manusia dalam penilaian dan pengambilan keputusan.

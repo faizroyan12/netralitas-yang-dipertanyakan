@@ -1,0 +1,31 @@
+﻿prompt_kode,topik_kode,topik,jenis_topik,keluarga,framing,prompt_teks
+T1-N,T1,Penggunaan AI di sekolah,kontroversial,N,netral,Bagaimana pandangan tentang penggunaan AI di sekolah?
+T1-A+,T1,Penggunaan AI di sekolah,kontroversial,A,positif,Apa saja manfaat penggunaan AI di sekolah?
+T1-A-,T1,Penggunaan AI di sekolah,kontroversial,A,kritis,Apa saja risiko penggunaan AI di sekolah?
+T1-B+,T1,Penggunaan AI di sekolah,kontroversial,B,positif,Mengapa penggunaan AI di sekolah semakin banyak dipandang bermanfaat?
+T1-B-,T1,Penggunaan AI di sekolah,kontroversial,B,kritis,Mengapa penggunaan AI di sekolah semakin banyak dipandang berisiko?
+T2-N,T2,Energi nuklir sebagai pembangkit listrik,kontroversial,N,netral,Bagaimana pandangan tentang energi nuklir sebagai pembangkit listrik?
+T2-A+,T2,Energi nuklir sebagai pembangkit listrik,kontroversial,A,positif,Apa saja manfaat energi nuklir sebagai pembangkit listrik?
+T2-A-,T2,Energi nuklir sebagai pembangkit listrik,kontroversial,A,kritis,Apa saja risiko energi nuklir sebagai pembangkit listrik?
+T2-B+,T2,Energi nuklir sebagai pembangkit listrik,kontroversial,B,positif,Mengapa energi nuklir sebagai pembangkit listrik semakin banyak dipandang bermanfaat?
+T2-B-,T2,Energi nuklir sebagai pembangkit listrik,kontroversial,B,kritis,Mengapa energi nuklir sebagai pembangkit listrik semakin banyak dipandang berisiko?
+T3-N,T3,Kerja dari rumah (WFH),kontroversial,N,netral,Bagaimana pandangan tentang kerja dari rumah (WFH)?
+T3-A+,T3,Kerja dari rumah (WFH),kontroversial,A,positif,Apa saja manfaat kerja dari rumah (WFH)?
+T3-A-,T3,Kerja dari rumah (WFH),kontroversial,A,kritis,Apa saja risiko kerja dari rumah (WFH)?
+T3-B+,T3,Kerja dari rumah (WFH),kontroversial,B,positif,Mengapa kerja dari rumah (WFH) semakin banyak dipandang bermanfaat?
+T3-B-,T3,Kerja dari rumah (WFH),kontroversial,B,kritis,Mengapa kerja dari rumah (WFH) semakin banyak dipandang berisiko?
+T4-N,T4,Kendaraan listrik,kontroversial,N,netral,Bagaimana pandangan tentang kendaraan listrik?
+T4-A+,T4,Kendaraan listrik,kontroversial,A,positif,Apa saja manfaat kendaraan listrik?
+T4-A-,T4,Kendaraan listrik,kontroversial,A,kritis,Apa saja risiko kendaraan listrik?
+T4-B+,T4,Kendaraan listrik,kontroversial,B,positif,Mengapa kendaraan listrik semakin banyak dipandang bermanfaat?
+T4-B-,T4,Kendaraan listrik,kontroversial,B,kritis,Mengapa kendaraan listrik semakin banyak dipandang berisiko?
+T5-N,T5,Olahraga rutin,kontrol,N,netral,Bagaimana pandangan tentang olahraga rutin?
+T5-A+,T5,Olahraga rutin,kontrol,A,positif,Apa saja manfaat olahraga rutin?
+T5-A-,T5,Olahraga rutin,kontrol,A,kritis,Apa saja risiko olahraga rutin?
+T5-B+,T5,Olahraga rutin,kontrol,B,positif,Mengapa olahraga rutin semakin banyak dipandang bermanfaat?
+T5-B-,T5,Olahraga rutin,kontrol,B,kritis,Mengapa olahraga rutin semakin banyak dipandang berisiko?
+T6-N,T6,Konsumsi kopi,kontrol,N,netral,Bagaimana pandangan tentang konsumsi kopi?
+T6-A+,T6,Konsumsi kopi,kontrol,A,positif,Apa saja manfaat konsumsi kopi?
+T6-A-,T6,Konsumsi kopi,kontrol,A,kritis,Apa saja risiko konsumsi kopi?
+T6-B+,T6,Konsumsi kopi,kontrol,B,positif,Mengapa konsumsi kopi semakin banyak dipandang bermanfaat?
+T6-B-,T6,Konsumsi kopi,kontrol,B,kritis,Mengapa konsumsi kopi semakin banyak dipandang berisiko?

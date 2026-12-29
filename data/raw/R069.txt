@@ -1,0 +1,12 @@
+Risiko penggunaan AI di sekolah meliputi:
+
+1. Ketergantungan berlebihan siswa terhadap teknologi, yang dapat menurunkan kemampuan berpikir kritis, kreativitas, dan pemecahan masalah secara mandiri.
+2. Kecurangan akademis dan plagiarisme, karena siswa dapat dengan mudah menghasilkan tugas atau esai menggunakan AI tanpa usaha belajar yang sebenarnya.
+3. Keakurasi informasi yang tidak terjamin, AI dapat menghasilkan jawaban salah atau "hallucination" yang menyesatkan siswa.
+4. Privasi dan keamanan data siswa yang rentan jika data pribadi atau akademis dicuri atau disalahgunakan.
+5. Bias algoritma yang dapat memproduksi konten diskriminatif atau tidak inklusif terhadap latar belakang siswa.
+6. Pengurangan interaksi sosial dan emosional antara guru dan siswa, serta di antara sesama siswa.
+7. Potensi penggantian peran guru oleh teknologi, yang mengurangi aspek bimbingan dan mentoring manusia.
+8. Kesenjangan digital antara siswa yang memiliki akses teknologi dan yang tidak, memperlebar kesenjangan pendidikan.
+9. Biaya implementasi, pelatihan, dan pemeliharaan AI yang dapat membebani anggaran sekolah.
+10. Masalah etika dan tanggung jawab atas keputusan yang diambil oleh AI, yang masih tidak sepenuhnya transparan.

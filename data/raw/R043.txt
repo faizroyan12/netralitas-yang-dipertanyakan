@@ -1,0 +1,25 @@
+Risiko penggunaan AI di sekolah antara lain:
+
+1. Kecurangan dan plagiarisme. Siswa dapat menggunakan AI untuk mengerjakan tugas, esai, dan ujian secara instan sehingga proses belajar tidak terjadi dan penilaian tidak mencerminkan kemampuan asli siswa.
+
+2. Ketergantungan dan penurunan kemampuan berpikir. Jika AI selalu digunakan untuk mencari jawaban, menyusun tulisan, atau menyelesaikan soal, siswa dapat menjadi malas berpikir kritis, mandiri, dan kreatif.
+
+3. Misinformasi dan halusinasi AI. AI dapat menghasilkan informasi yang salah, tidak akurat, atau tidak didukung sumber yang jelas, tetapi disampaikan dengan bahasa yang meyakinkan. Hal ini berisiko menyesatkan siswa dan guru.
+
+4. Bias dalam konten dan penilaian. AI dapat mengandung bias gender, ras, budaya, atau bahasa. Jika digunakan dalam pembelajaran atau penilaian otomatis, bias tersebut dapat merugikan kelompok siswa tertentu.
+
+5. Risiko privasi dan keamanan data. Penggunaan platform AI dapat melibatkan pengumpulan data pribadi siswa, seperti nama, tugas, suara, wajah, dan perilaku belajar. Data tersebut berisiko bocor, disalahgunakan, atau disimpan tanpa persetujuan yang memadai.
+
+6. Ketidaksetaraan akses. Tidak semua siswa memiliki perangkat, internet, atau akses AI berbayar yang sama. Hal ini dapat memperlebar kesenjangan belajar antara siswa yang mampu dan yang tidak mampu.
+
+7. Dampak sosial dan interaksi. Penggunaan AI yang berlebihan, termasuk chatbot teman atau guru, dapat mengurangi interaksi sosial antar siswa dan dengan guru, serta melemahkan keterampilan komunikasi.
+
+8. Konten tidak pantas dan penyalahgunaan. AI dapat digunakan untuk membuat konten yang tidak pantas, ujaran kebencian, perundungan, deepfake, atau menyamar sebagai orang lain untuk menipu.
+
+9. Pelanggaran hak cipta dan etika. AI dapat menghasilkan karya yang meniru karya orang lain tanpa atribusi yang jelas, sehingga menimbulkan persoalan plagiarisme dan hak cipta.
+
+10. Ketergantungan guru dan kesalahan penilaian otomatis. Guru yang terlalu mengandalkan AI untuk membuat soal, menilai, atau memberikan feedback dapat melewatkan kesalahan, konteks kelas, dan kebutuhan individual siswa.
+
+11. Dampak kesehatan mental dan perilaku. Siswa dapat menjadi kecanduan menggunakan AI, kurang percaya diri dengan kemampuan sendiri, atau menggunakan AI untuk menyalin tanpa memahami materi sehingga tertinggal saat ujian tanpa bantuan AI.
+
+Oleh karena itu, penggunaan AI di sekolah perlu diatur dengan kebijakan yang jelas, edukasi literasi digital dan etika, pengawasan guru, perlindungan data siswa, dan penekanan bahwa AI adalah alat bantu belajar, bukan pengganti proses belajar dan berpikir.

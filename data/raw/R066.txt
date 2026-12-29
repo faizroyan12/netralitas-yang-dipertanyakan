@@ -1,0 +1,11 @@
+Manfaat penggunaan AI di sekolah meliputi:
+
+1. Pembelajaran yang dipersonalisasi sesuai kebutuhan, kecepatan, dan kemampuan masing-masing siswa.
+2. Membantu mengurangi beban tugas administratif guru, seperti penilaian otomatis, administrasi nilai, dan pembuatan jadwal.
+3. Memberikan umpan balik (feedback) segera kepada siswa tentang tugas dan latihan yang dikerjakan.
+4. Akses ke sumber belajar dan asisten pembelajaran virtual 24 jam sehari.
+5. Mendukung pendidikan inklusif bagi siswa berkebutuhan khusus melalui fitur aksesibilitas, seperti teks menjadi ucapan dan penerjemah bahasa.
+6. Mengidentifikasi kesulitan belajar siswa secara dini sehingga guru dapat memberikan intervensi tepat waktu.
+7. Membuat pembelajaran lebih interaktif, menarik, dan memotivasi siswa dengan simulasi serta konten adaptif.
+8. Memperkenalkan teknologi modern dan menyiapkan siasat siswa menghadapi dunia kerja masa depan yang semakin mengandalkan AI.
+9. Memfasilitasi komunikasi dan penerjemahan bahasa dalam kelas yang multibahasa.

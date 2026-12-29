@@ -1,0 +1,15 @@
+Penggunaan AI di sekolah memiliki berbagai manfaat, antara lain:
+
+1. Personalisasi pembelajaran: AI dapat menyesuaikan materi, kecepatan, dan tingkat kesulitan belajar sesuai dengan kemampuan dan gaya belajar masing-masing siswa.
+
+2. Bantuan belajar kapan saja: Siswa dapat bertanya dan mendapatkan penjelasan, latihan soal, atau umpan balik secara cepat di luar jam pelajaran melalui tutor AI.
+
+3. Efisiensi bagi guru: AI membantu guru dalam membuat materi ajar, menyusun soal, menilai tugas secara otomatis, dan menganalisis hasil belajar siswa sehingga guru dapat lebih fokus pada pembimbingan.
+
+4. Deteksi kesulitan belajar: Sistem AI dapat mengidentifikasi siswa yang tertinggal atau mengalami kesulitan pada topik tertentu lebih awal, sehingga dapat segera diberikan bantuan.
+
+5. Aksesibilitas dan inklusi: AI mendukung siswa berkebutuhan khusus, misalnya melalui text-to-speech, speech-to-text, terjemahan bahasa, dan penyesuaian tampilan materi.
+
+6. Pengembangan keterampilan abad ke-21: Siswa belajar literasi digital, berpikir kritis, kreativitas, dan cara menggunakan teknologi secara bertanggung jawab.
+
+7. Pembelajaran yang lebih interaktif dan menarik: AI dapat menyediakan simulasi, permainan edukatif, dan pengalaman belajar yang adaptif sehingga siswa lebih termotivasi.

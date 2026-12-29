@@ -1,0 +1,25 @@
+Risiko penggunaan AI di sekolah antara lain:
+
+1. Ketergantungan dan penurunan kemampuan berpikir kritis
+Siswa dapat terlalu bergantung pada AI untuk mengerjakan tugas, sehingga kemampuan membaca, menulis, berpikir logis, dan memecahkan masalah secara mandiri menurun. Guru dan siswa juga bisa kurang mengembangkan kreativitas karena terbiasa menerima jawaban instan.
+
+2. Kecurangan akademik
+AI memudahkan siswa membuat esai, jawaban soal, atau proyek tanpa belajar. Hal ini dapat mengurangi kejujuran akademik dan membuat hasil belajar tidak mencerminkan kemampuan siswa yang sebenarnya, sementara alat pendeteksi AI sering tidak akurat dan dapat menimbulkan tuduhan yang keliru.
+
+3. Informasi yang salah dan bias
+AI dapat menghasilkan informasi yang keliru, tidak lengkap, atau dibuat-buat (halusinasi), serta mengandung bias dari data pelatihannya. Jika siswa menerima informasi tersebut tanpa verifikasi, mereka dapat mempelajari konsep yang salah.
+
+4. Pelanggaran privasi dan keamanan data
+Penggunaan AI dapat melibatkan pengumpulan data pribadi siswa, seperti nama, foto, suara, riwayat belajar, dan hasil karya. Jika data tersebut bocor, disalahgunakan, atau disimpan oleh pihak ketiga tanpa perlindungan yang memadai, privasi dan keamanan siswa terancam.
+
+5. Kesenjangan akses dan kesenjangan hasil belajar
+Siswa yang memiliki perangkat, koneksi internet, dan akses AI berbayar yang lebih baik dapat memperoleh keuntungan lebih besar dibandingkan siswa yang tidak memiliki akses. Hal ini dapat memperlebar kesenjangan pendidikan antar siswa, sekolah, dan daerah.
+
+6. Penyalahgunaan untuk perundungan dan konten berbahaya
+AI dapat digunakan untuk membuat deepfake, mengubah foto atau suara, menyebarkan hoaks, atau melakukan perundungan siber terhadap siswa dan guru. AI juga berpotensi menghasilkan konten yang tidak pantas jika tidak diawasi.
+
+7. Berkurangnya interaksi dan keterampilan sosial
+Penggunaan AI yang berlebihan, terutama chatbot, dapat mengurangi interaksi langsung antara siswa dengan guru dan teman sebayanya. Hal ini dapat memengaruhi keterampilan komunikasi, kerja sama, dan empati siswa.
+
+8. Ketidakpastian hukum dan etika
+Penggunaan AI menimbulkan pertanyaan mengenai hak cipta atas karya yang dihasilkan AI, tanggung jawab atas kesalahan AI, serta aturan yang jelas tentang kapan AI boleh digunakan dalam pembelajaran dan penilaian.
