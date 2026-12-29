@@ -62,9 +62,7 @@ Asisten AI **OpenCode** (dijalankan dengan model sesi yang tersedia saat penulis
 
 ## Sitasi
 
-Hibatulloh, F. R. (2026). *Netralitas yang dipertanyakan: Studi eksploratif perbandingan perspektif respons model AI generatif berbahasa Indonesia terhadap variasi framing prompt* [Karya ilmiah independen]. https://github.com/USERNAME/REPO
-
-> Ganti `USERNAME/REPO` dengan alamat repositori Anda setelah diunggah.
+Hibatulloh, F. R. (2026). *Netralitas yang dipertanyakan: Studi eksploratif perbandingan perspektif respons model AI generatif berbahasa Indonesia terhadap variasi framing prompt* [Karya ilmiah independen]. https://github.com/faizroyan12/netralitas-yang-dipertanyakan
 
 ## Lisensi
 
