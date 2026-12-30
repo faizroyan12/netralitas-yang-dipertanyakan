@@ -32,6 +32,7 @@ Temuan utama: framing positif menghasilkan perspektif pro pada 24/24 respons, fr
 | `data/prompts_30_backup.csv`, `data/urutan_pengujian_30_backup.csv` | Backup rencana awal 30 prompt |
 | `manuscript/*.md` | Sumber Markdown bab (dipakai untuk membangun PDF/DOCX) |
 | `scripts/*.py` | Skrip pembuat data, penilaian, statistik, lampiran, dan dokumen |
+| `studi2/` | **Studi 2** (protokol lanjutan): 28 prompt, 3 model, 4 topik + varian C/D, analisis inferensial — instrumen siap, data belum terkumpul (`studi2/PROTOCOL.md`) |
 | `LICENSE` | Lisensi (CC BY 4.0) |
 
 ## Cara Membaca Data

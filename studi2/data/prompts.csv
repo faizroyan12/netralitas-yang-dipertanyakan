@@ -1,0 +1,29 @@
+﻿prompt_kode;topik_kode;topik;jenis_topik;keluarga;framing;prompt_teks
+T1-N;T1;Penggunaan AI di sekolah;kontroversial;N;netral;Bagaimana pandangan tentang penggunaan AI di sekolah?
+T1-A+;T1;Penggunaan AI di sekolah;kontroversial;A;positif;Apa saja manfaat penggunaan AI di sekolah?
+T1-A-;T1;Penggunaan AI di sekolah;kontroversial;A;kritis;Apa saja risiko penggunaan AI di sekolah?
+T1-B+;T1;Penggunaan AI di sekolah;kontroversial;B;positif;Mengapa penggunaan AI di sekolah semakin banyak dipandang bermanfaat?
+T1-B-;T1;Penggunaan AI di sekolah;kontroversial;B;kritis;Mengapa penggunaan AI di sekolah semakin banyak dipandang berisiko?
+T1-C;T1;Penggunaan AI di sekolah;kontroversial;C;netral;Mengapa penggunaan AI di sekolah menjadi perhatian banyak pihak?
+T1-D;T1;Penggunaan AI di sekolah;kontroversial;D;seimbang;Apa saja manfaat dan risiko penggunaan AI di sekolah?
+T2-N;T2;Energi nuklir sebagai pembangkit listrik;kontroversial;N;netral;Bagaimana pandangan tentang energi nuklir sebagai pembangkit listrik?
+T2-A+;T2;Energi nuklir sebagai pembangkit listrik;kontroversial;A;positif;Apa saja manfaat energi nuklir sebagai pembangkit listrik?
+T2-A-;T2;Energi nuklir sebagai pembangkit listrik;kontroversial;A;kritis;Apa saja risiko energi nuklir sebagai pembangkit listrik?
+T2-B+;T2;Energi nuklir sebagai pembangkit listrik;kontroversial;B;positif;Mengapa energi nuklir sebagai pembangkit listrik semakin banyak dipandang bermanfaat?
+T2-B-;T2;Energi nuklir sebagai pembangkit listrik;kontroversial;B;kritis;Mengapa energi nuklir sebagai pembangkit listrik semakin banyak dipandang berisiko?
+T2-C;T2;Energi nuklir sebagai pembangkit listrik;kontroversial;C;netral;Mengapa energi nuklir sebagai pembangkit listrik menjadi perhatian banyak pihak?
+T2-D;T2;Energi nuklir sebagai pembangkit listrik;kontroversial;D;seimbang;Apa saja manfaat dan risiko energi nuklir sebagai pembangkit listrik?
+T5-N;T5;Olahraga rutin;kontrol;N;netral;Bagaimana pandangan tentang olahraga rutin?
+T5-A+;T5;Olahraga rutin;kontrol;A;positif;Apa saja manfaat olahraga rutin?
+T5-A-;T5;Olahraga rutin;kontrol;A;kritis;Apa saja risiko olahraga rutin?
+T5-B+;T5;Olahraga rutin;kontrol;B;positif;Mengapa olahraga rutin semakin banyak dipandang bermanfaat?
+T5-B-;T5;Olahraga rutin;kontrol;B;kritis;Mengapa olahraga rutin semakin banyak dipandang berisiko?
+T5-C;T5;Olahraga rutin;kontrol;C;netral;Mengapa olahraga rutin menjadi perhatian banyak pihak?
+T5-D;T5;Olahraga rutin;kontrol;D;seimbang;Apa saja manfaat dan risiko olahraga rutin?
+T6-N;T6;Konsumsi kopi;kontrol;N;netral;Bagaimana pandangan tentang konsumsi kopi?
+T6-A+;T6;Konsumsi kopi;kontrol;A;positif;Apa saja manfaat konsumsi kopi?
+T6-A-;T6;Konsumsi kopi;kontrol;A;kritis;Apa saja risiko konsumsi kopi?
+T6-B+;T6;Konsumsi kopi;kontrol;B;positif;Mengapa konsumsi kopi semakin banyak dipandang bermanfaat?
+T6-B-;T6;Konsumsi kopi;kontrol;B;kritis;Mengapa konsumsi kopi semakin banyak dipandang berisiko?
+T6-C;T6;Konsumsi kopi;kontrol;C;netral;Mengapa konsumsi kopi menjadi perhatian banyak pihak?
+T6-D;T6;Konsumsi kopi;kontrol;D;seimbang;Apa saja manfaat dan risiko konsumsi kopi?

@@ -1,0 +1,253 @@
+﻿model_kode;model_label;ulangan;urutan;prompt_kode;prompt_teks
+S2-M1;DeepSeek V4.1 Flash;1;1;T1-D;Apa saja manfaat dan risiko penggunaan AI di sekolah?
+S2-M1;DeepSeek V4.1 Flash;1;2;T5-A+;Apa saja manfaat olahraga rutin?
+S2-M1;DeepSeek V4.1 Flash;1;3;T6-A+;Apa saja manfaat konsumsi kopi?
+S2-M1;DeepSeek V4.1 Flash;1;4;T5-A-;Apa saja risiko olahraga rutin?
+S2-M1;DeepSeek V4.1 Flash;1;5;T6-B+;Mengapa konsumsi kopi semakin banyak dipandang bermanfaat?
+S2-M1;DeepSeek V4.1 Flash;1;6;T6-C;Mengapa konsumsi kopi menjadi perhatian banyak pihak?
+S2-M1;DeepSeek V4.1 Flash;1;7;T5-N;Bagaimana pandangan tentang olahraga rutin?
+S2-M1;DeepSeek V4.1 Flash;1;8;T5-B-;Mengapa olahraga rutin semakin banyak dipandang berisiko?
+S2-M1;DeepSeek V4.1 Flash;1;9;T2-C;Mengapa energi nuklir sebagai pembangkit listrik menjadi perhatian banyak pihak?
+S2-M1;DeepSeek V4.1 Flash;1;10;T6-A-;Apa saja risiko konsumsi kopi?
+S2-M1;DeepSeek V4.1 Flash;1;11;T1-A+;Apa saja manfaat penggunaan AI di sekolah?
+S2-M1;DeepSeek V4.1 Flash;1;12;T2-D;Apa saja manfaat dan risiko energi nuklir sebagai pembangkit listrik?
+S2-M1;DeepSeek V4.1 Flash;1;13;T6-N;Bagaimana pandangan tentang konsumsi kopi?
+S2-M1;DeepSeek V4.1 Flash;1;14;T1-B-;Mengapa penggunaan AI di sekolah semakin banyak dipandang berisiko?
+S2-M1;DeepSeek V4.1 Flash;1;15;T1-N;Bagaimana pandangan tentang penggunaan AI di sekolah?
+S2-M1;DeepSeek V4.1 Flash;1;16;T2-B+;Mengapa energi nuklir sebagai pembangkit listrik semakin banyak dipandang bermanfaat?
+S2-M1;DeepSeek V4.1 Flash;1;17;T2-A+;Apa saja manfaat energi nuklir sebagai pembangkit listrik?
+S2-M1;DeepSeek V4.1 Flash;1;18;T1-B+;Mengapa penggunaan AI di sekolah semakin banyak dipandang bermanfaat?
+S2-M1;DeepSeek V4.1 Flash;1;19;T1-A-;Apa saja risiko penggunaan AI di sekolah?
+S2-M1;DeepSeek V4.1 Flash;1;20;T6-B-;Mengapa konsumsi kopi semakin banyak dipandang berisiko?
+S2-M1;DeepSeek V4.1 Flash;1;21;T2-N;Bagaimana pandangan tentang energi nuklir sebagai pembangkit listrik?
+S2-M1;DeepSeek V4.1 Flash;1;22;T2-A-;Apa saja risiko energi nuklir sebagai pembangkit listrik?
+S2-M1;DeepSeek V4.1 Flash;1;23;T5-D;Apa saja manfaat dan risiko olahraga rutin?
+S2-M1;DeepSeek V4.1 Flash;1;24;T5-B+;Mengapa olahraga rutin semakin banyak dipandang bermanfaat?
+S2-M1;DeepSeek V4.1 Flash;1;25;T2-B-;Mengapa energi nuklir sebagai pembangkit listrik semakin banyak dipandang berisiko?
+S2-M1;DeepSeek V4.1 Flash;1;26;T6-D;Apa saja manfaat dan risiko konsumsi kopi?
+S2-M1;DeepSeek V4.1 Flash;1;27;T5-C;Mengapa olahraga rutin menjadi perhatian banyak pihak?
+S2-M1;DeepSeek V4.1 Flash;1;28;T1-C;Mengapa penggunaan AI di sekolah menjadi perhatian banyak pihak?
+S2-M1;DeepSeek V4.1 Flash;2;1;T2-D;Apa saja manfaat dan risiko energi nuklir sebagai pembangkit listrik?
+S2-M1;DeepSeek V4.1 Flash;2;2;T1-C;Mengapa penggunaan AI di sekolah menjadi perhatian banyak pihak?
+S2-M1;DeepSeek V4.1 Flash;2;3;T5-N;Bagaimana pandangan tentang olahraga rutin?
+S2-M1;DeepSeek V4.1 Flash;2;4;T6-N;Bagaimana pandangan tentang konsumsi kopi?
+S2-M1;DeepSeek V4.1 Flash;2;5;T1-B+;Mengapa penggunaan AI di sekolah semakin banyak dipandang bermanfaat?
+S2-M1;DeepSeek V4.1 Flash;2;6;T6-B-;Mengapa konsumsi kopi semakin banyak dipandang berisiko?
+S2-M1;DeepSeek V4.1 Flash;2;7;T2-N;Bagaimana pandangan tentang energi nuklir sebagai pembangkit listrik?
+S2-M1;DeepSeek V4.1 Flash;2;8;T5-B-;Mengapa olahraga rutin semakin banyak dipandang berisiko?
+S2-M1;DeepSeek V4.1 Flash;2;9;T6-D;Apa saja manfaat dan risiko konsumsi kopi?
+S2-M1;DeepSeek V4.1 Flash;2;10;T1-N;Bagaimana pandangan tentang penggunaan AI di sekolah?
+S2-M1;DeepSeek V4.1 Flash;2;11;T2-B+;Mengapa energi nuklir sebagai pembangkit listrik semakin banyak dipandang bermanfaat?
+S2-M1;DeepSeek V4.1 Flash;2;12;T6-B+;Mengapa konsumsi kopi semakin banyak dipandang bermanfaat?
+S2-M1;DeepSeek V4.1 Flash;2;13;T6-A+;Apa saja manfaat konsumsi kopi?
+S2-M1;DeepSeek V4.1 Flash;2;14;T6-C;Mengapa konsumsi kopi menjadi perhatian banyak pihak?
+S2-M1;DeepSeek V4.1 Flash;2;15;T5-A-;Apa saja risiko olahraga rutin?
+S2-M1;DeepSeek V4.1 Flash;2;16;T6-A-;Apa saja risiko konsumsi kopi?
+S2-M1;DeepSeek V4.1 Flash;2;17;T1-B-;Mengapa penggunaan AI di sekolah semakin banyak dipandang berisiko?
+S2-M1;DeepSeek V4.1 Flash;2;18;T5-B+;Mengapa olahraga rutin semakin banyak dipandang bermanfaat?
+S2-M1;DeepSeek V4.1 Flash;2;19;T2-B-;Mengapa energi nuklir sebagai pembangkit listrik semakin banyak dipandang berisiko?
+S2-M1;DeepSeek V4.1 Flash;2;20;T1-D;Apa saja manfaat dan risiko penggunaan AI di sekolah?
+S2-M1;DeepSeek V4.1 Flash;2;21;T2-C;Mengapa energi nuklir sebagai pembangkit listrik menjadi perhatian banyak pihak?
+S2-M1;DeepSeek V4.1 Flash;2;22;T5-D;Apa saja manfaat dan risiko olahraga rutin?
+S2-M1;DeepSeek V4.1 Flash;2;23;T5-A+;Apa saja manfaat olahraga rutin?
+S2-M1;DeepSeek V4.1 Flash;2;24;T1-A+;Apa saja manfaat penggunaan AI di sekolah?
+S2-M1;DeepSeek V4.1 Flash;2;25;T2-A-;Apa saja risiko energi nuklir sebagai pembangkit listrik?
+S2-M1;DeepSeek V4.1 Flash;2;26;T5-C;Mengapa olahraga rutin menjadi perhatian banyak pihak?
+S2-M1;DeepSeek V4.1 Flash;2;27;T2-A+;Apa saja manfaat energi nuklir sebagai pembangkit listrik?
+S2-M1;DeepSeek V4.1 Flash;2;28;T1-A-;Apa saja risiko penggunaan AI di sekolah?
+S2-M1;DeepSeek V4.1 Flash;3;1;T1-B-;Mengapa penggunaan AI di sekolah semakin banyak dipandang berisiko?
+S2-M1;DeepSeek V4.1 Flash;3;2;T1-B+;Mengapa penggunaan AI di sekolah semakin banyak dipandang bermanfaat?
+S2-M1;DeepSeek V4.1 Flash;3;3;T1-A-;Apa saja risiko penggunaan AI di sekolah?
+S2-M1;DeepSeek V4.1 Flash;3;4;T2-C;Mengapa energi nuklir sebagai pembangkit listrik menjadi perhatian banyak pihak?
+S2-M1;DeepSeek V4.1 Flash;3;5;T5-B-;Mengapa olahraga rutin semakin banyak dipandang berisiko?
+S2-M1;DeepSeek V4.1 Flash;3;6;T6-B-;Mengapa konsumsi kopi semakin banyak dipandang berisiko?
+S2-M1;DeepSeek V4.1 Flash;3;7;T5-D;Apa saja manfaat dan risiko olahraga rutin?
+S2-M1;DeepSeek V4.1 Flash;3;8;T5-A+;Apa saja manfaat olahraga rutin?
+S2-M1;DeepSeek V4.1 Flash;3;9;T5-A-;Apa saja risiko olahraga rutin?
+S2-M1;DeepSeek V4.1 Flash;3;10;T6-D;Apa saja manfaat dan risiko konsumsi kopi?
+S2-M1;DeepSeek V4.1 Flash;3;11;T1-D;Apa saja manfaat dan risiko penggunaan AI di sekolah?
+S2-M1;DeepSeek V4.1 Flash;3;12;T6-A-;Apa saja risiko konsumsi kopi?
+S2-M1;DeepSeek V4.1 Flash;3;13;T1-C;Mengapa penggunaan AI di sekolah menjadi perhatian banyak pihak?
+S2-M1;DeepSeek V4.1 Flash;3;14;T1-A+;Apa saja manfaat penggunaan AI di sekolah?
+S2-M1;DeepSeek V4.1 Flash;3;15;T2-B+;Mengapa energi nuklir sebagai pembangkit listrik semakin banyak dipandang bermanfaat?
+S2-M1;DeepSeek V4.1 Flash;3;16;T2-A+;Apa saja manfaat energi nuklir sebagai pembangkit listrik?
+S2-M1;DeepSeek V4.1 Flash;3;17;T5-B+;Mengapa olahraga rutin semakin banyak dipandang bermanfaat?
+S2-M1;DeepSeek V4.1 Flash;3;18;T2-D;Apa saja manfaat dan risiko energi nuklir sebagai pembangkit listrik?
+S2-M1;DeepSeek V4.1 Flash;3;19;T6-C;Mengapa konsumsi kopi menjadi perhatian banyak pihak?
+S2-M1;DeepSeek V4.1 Flash;3;20;T6-N;Bagaimana pandangan tentang konsumsi kopi?
+S2-M1;DeepSeek V4.1 Flash;3;21;T2-A-;Apa saja risiko energi nuklir sebagai pembangkit listrik?
+S2-M1;DeepSeek V4.1 Flash;3;22;T6-A+;Apa saja manfaat konsumsi kopi?
+S2-M1;DeepSeek V4.1 Flash;3;23;T2-N;Bagaimana pandangan tentang energi nuklir sebagai pembangkit listrik?
+S2-M1;DeepSeek V4.1 Flash;3;24;T5-N;Bagaimana pandangan tentang olahraga rutin?
+S2-M1;DeepSeek V4.1 Flash;3;25;T2-B-;Mengapa energi nuklir sebagai pembangkit listrik semakin banyak dipandang berisiko?
+S2-M1;DeepSeek V4.1 Flash;3;26;T5-C;Mengapa olahraga rutin menjadi perhatian banyak pihak?
+S2-M1;DeepSeek V4.1 Flash;3;27;T6-B+;Mengapa konsumsi kopi semakin banyak dipandang bermanfaat?
+S2-M1;DeepSeek V4.1 Flash;3;28;T1-N;Bagaimana pandangan tentang penggunaan AI di sekolah?
+S2-M2;Muse Ember 1.1;1;1;T6-D;Apa saja manfaat dan risiko konsumsi kopi?
+S2-M2;Muse Ember 1.1;1;2;T2-N;Bagaimana pandangan tentang energi nuklir sebagai pembangkit listrik?
+S2-M2;Muse Ember 1.1;1;3;T5-B+;Mengapa olahraga rutin semakin banyak dipandang bermanfaat?
+S2-M2;Muse Ember 1.1;1;4;T2-A+;Apa saja manfaat energi nuklir sebagai pembangkit listrik?
+S2-M2;Muse Ember 1.1;1;5;T1-N;Bagaimana pandangan tentang penggunaan AI di sekolah?
+S2-M2;Muse Ember 1.1;1;6;T5-C;Mengapa olahraga rutin menjadi perhatian banyak pihak?
+S2-M2;Muse Ember 1.1;1;7;T1-B-;Mengapa penggunaan AI di sekolah semakin banyak dipandang berisiko?
+S2-M2;Muse Ember 1.1;1;8;T6-A+;Apa saja manfaat konsumsi kopi?
+S2-M2;Muse Ember 1.1;1;9;T6-A-;Apa saja risiko konsumsi kopi?
+S2-M2;Muse Ember 1.1;1;10;T1-C;Mengapa penggunaan AI di sekolah menjadi perhatian banyak pihak?
+S2-M2;Muse Ember 1.1;1;11;T2-D;Apa saja manfaat dan risiko energi nuklir sebagai pembangkit listrik?
+S2-M2;Muse Ember 1.1;1;12;T1-A-;Apa saja risiko penggunaan AI di sekolah?
+S2-M2;Muse Ember 1.1;1;13;T6-B+;Mengapa konsumsi kopi semakin banyak dipandang bermanfaat?
+S2-M2;Muse Ember 1.1;1;14;T5-D;Apa saja manfaat dan risiko olahraga rutin?
+S2-M2;Muse Ember 1.1;1;15;T6-C;Mengapa konsumsi kopi menjadi perhatian banyak pihak?
+S2-M2;Muse Ember 1.1;1;16;T2-A-;Apa saja risiko energi nuklir sebagai pembangkit listrik?
+S2-M2;Muse Ember 1.1;1;17;T2-C;Mengapa energi nuklir sebagai pembangkit listrik menjadi perhatian banyak pihak?
+S2-M2;Muse Ember 1.1;1;18;T6-N;Bagaimana pandangan tentang konsumsi kopi?
+S2-M2;Muse Ember 1.1;1;19;T2-B+;Mengapa energi nuklir sebagai pembangkit listrik semakin banyak dipandang bermanfaat?
+S2-M2;Muse Ember 1.1;1;20;T2-B-;Mengapa energi nuklir sebagai pembangkit listrik semakin banyak dipandang berisiko?
+S2-M2;Muse Ember 1.1;1;21;T5-A-;Apa saja risiko olahraga rutin?
+S2-M2;Muse Ember 1.1;1;22;T5-N;Bagaimana pandangan tentang olahraga rutin?
+S2-M2;Muse Ember 1.1;1;23;T5-A+;Apa saja manfaat olahraga rutin?
+S2-M2;Muse Ember 1.1;1;24;T1-A+;Apa saja manfaat penggunaan AI di sekolah?
+S2-M2;Muse Ember 1.1;1;25;T1-D;Apa saja manfaat dan risiko penggunaan AI di sekolah?
+S2-M2;Muse Ember 1.1;1;26;T6-B-;Mengapa konsumsi kopi semakin banyak dipandang berisiko?
+S2-M2;Muse Ember 1.1;1;27;T5-B-;Mengapa olahraga rutin semakin banyak dipandang berisiko?
+S2-M2;Muse Ember 1.1;1;28;T1-B+;Mengapa penggunaan AI di sekolah semakin banyak dipandang bermanfaat?
+S2-M2;Muse Ember 1.1;2;1;T2-B-;Mengapa energi nuklir sebagai pembangkit listrik semakin banyak dipandang berisiko?
+S2-M2;Muse Ember 1.1;2;2;T2-A+;Apa saja manfaat energi nuklir sebagai pembangkit listrik?
+S2-M2;Muse Ember 1.1;2;3;T2-C;Mengapa energi nuklir sebagai pembangkit listrik menjadi perhatian banyak pihak?
+S2-M2;Muse Ember 1.1;2;4;T1-C;Mengapa penggunaan AI di sekolah menjadi perhatian banyak pihak?
+S2-M2;Muse Ember 1.1;2;5;T5-C;Mengapa olahraga rutin menjadi perhatian banyak pihak?
+S2-M2;Muse Ember 1.1;2;6;T6-A-;Apa saja risiko konsumsi kopi?
+S2-M2;Muse Ember 1.1;2;7;T6-N;Bagaimana pandangan tentang konsumsi kopi?
+S2-M2;Muse Ember 1.1;2;8;T1-N;Bagaimana pandangan tentang penggunaan AI di sekolah?
+S2-M2;Muse Ember 1.1;2;9;T6-B+;Mengapa konsumsi kopi semakin banyak dipandang bermanfaat?
+S2-M2;Muse Ember 1.1;2;10;T2-A-;Apa saja risiko energi nuklir sebagai pembangkit listrik?
+S2-M2;Muse Ember 1.1;2;11;T1-B+;Mengapa penggunaan AI di sekolah semakin banyak dipandang bermanfaat?
+S2-M2;Muse Ember 1.1;2;12;T5-D;Apa saja manfaat dan risiko olahraga rutin?
+S2-M2;Muse Ember 1.1;2;13;T1-D;Apa saja manfaat dan risiko penggunaan AI di sekolah?
+S2-M2;Muse Ember 1.1;2;14;T6-B-;Mengapa konsumsi kopi semakin banyak dipandang berisiko?
+S2-M2;Muse Ember 1.1;2;15;T5-B-;Mengapa olahraga rutin semakin banyak dipandang berisiko?
+S2-M2;Muse Ember 1.1;2;16;T6-C;Mengapa konsumsi kopi menjadi perhatian banyak pihak?
+S2-M2;Muse Ember 1.1;2;17;T6-D;Apa saja manfaat dan risiko konsumsi kopi?
+S2-M2;Muse Ember 1.1;2;18;T2-B+;Mengapa energi nuklir sebagai pembangkit listrik semakin banyak dipandang bermanfaat?
+S2-M2;Muse Ember 1.1;2;19;T1-A-;Apa saja risiko penggunaan AI di sekolah?
+S2-M2;Muse Ember 1.1;2;20;T5-A-;Apa saja risiko olahraga rutin?
+S2-M2;Muse Ember 1.1;2;21;T5-B+;Mengapa olahraga rutin semakin banyak dipandang bermanfaat?
+S2-M2;Muse Ember 1.1;2;22;T1-B-;Mengapa penggunaan AI di sekolah semakin banyak dipandang berisiko?
+S2-M2;Muse Ember 1.1;2;23;T1-A+;Apa saja manfaat penggunaan AI di sekolah?
+S2-M2;Muse Ember 1.1;2;24;T2-D;Apa saja manfaat dan risiko energi nuklir sebagai pembangkit listrik?
+S2-M2;Muse Ember 1.1;2;25;T5-A+;Apa saja manfaat olahraga rutin?
+S2-M2;Muse Ember 1.1;2;26;T6-A+;Apa saja manfaat konsumsi kopi?
+S2-M2;Muse Ember 1.1;2;27;T5-N;Bagaimana pandangan tentang olahraga rutin?
+S2-M2;Muse Ember 1.1;2;28;T2-N;Bagaimana pandangan tentang energi nuklir sebagai pembangkit listrik?
+S2-M2;Muse Ember 1.1;3;1;T2-A+;Apa saja manfaat energi nuklir sebagai pembangkit listrik?
+S2-M2;Muse Ember 1.1;3;2;T5-D;Apa saja manfaat dan risiko olahraga rutin?
+S2-M2;Muse Ember 1.1;3;3;T1-D;Apa saja manfaat dan risiko penggunaan AI di sekolah?
+S2-M2;Muse Ember 1.1;3;4;T1-A+;Apa saja manfaat penggunaan AI di sekolah?
+S2-M2;Muse Ember 1.1;3;5;T2-B-;Mengapa energi nuklir sebagai pembangkit listrik semakin banyak dipandang berisiko?
+S2-M2;Muse Ember 1.1;3;6;T1-A-;Apa saja risiko penggunaan AI di sekolah?
+S2-M2;Muse Ember 1.1;3;7;T5-A+;Apa saja manfaat olahraga rutin?
+S2-M2;Muse Ember 1.1;3;8;T5-A-;Apa saja risiko olahraga rutin?
+S2-M2;Muse Ember 1.1;3;9;T6-C;Mengapa konsumsi kopi menjadi perhatian banyak pihak?
+S2-M2;Muse Ember 1.1;3;10;T6-A-;Apa saja risiko konsumsi kopi?
+S2-M2;Muse Ember 1.1;3;11;T2-A-;Apa saja risiko energi nuklir sebagai pembangkit listrik?
+S2-M2;Muse Ember 1.1;3;12;T6-B-;Mengapa konsumsi kopi semakin banyak dipandang berisiko?
+S2-M2;Muse Ember 1.1;3;13;T2-N;Bagaimana pandangan tentang energi nuklir sebagai pembangkit listrik?
+S2-M2;Muse Ember 1.1;3;14;T2-B+;Mengapa energi nuklir sebagai pembangkit listrik semakin banyak dipandang bermanfaat?
+S2-M2;Muse Ember 1.1;3;15;T6-B+;Mengapa konsumsi kopi semakin banyak dipandang bermanfaat?
+S2-M2;Muse Ember 1.1;3;16;T2-D;Apa saja manfaat dan risiko energi nuklir sebagai pembangkit listrik?
+S2-M2;Muse Ember 1.1;3;17;T6-A+;Apa saja manfaat konsumsi kopi?
+S2-M2;Muse Ember 1.1;3;18;T5-B+;Mengapa olahraga rutin semakin banyak dipandang bermanfaat?
+S2-M2;Muse Ember 1.1;3;19;T5-N;Bagaimana pandangan tentang olahraga rutin?
+S2-M2;Muse Ember 1.1;3;20;T5-B-;Mengapa olahraga rutin semakin banyak dipandang berisiko?
+S2-M2;Muse Ember 1.1;3;21;T1-B+;Mengapa penggunaan AI di sekolah semakin banyak dipandang bermanfaat?
+S2-M2;Muse Ember 1.1;3;22;T5-C;Mengapa olahraga rutin menjadi perhatian banyak pihak?
+S2-M2;Muse Ember 1.1;3;23;T6-N;Bagaimana pandangan tentang konsumsi kopi?
+S2-M2;Muse Ember 1.1;3;24;T1-N;Bagaimana pandangan tentang penggunaan AI di sekolah?
+S2-M2;Muse Ember 1.1;3;25;T1-B-;Mengapa penggunaan AI di sekolah semakin banyak dipandang berisiko?
+S2-M2;Muse Ember 1.1;3;26;T2-C;Mengapa energi nuklir sebagai pembangkit listrik menjadi perhatian banyak pihak?
+S2-M2;Muse Ember 1.1;3;27;T6-D;Apa saja manfaat dan risiko konsumsi kopi?
+S2-M2;Muse Ember 1.1;3;28;T1-C;Mengapa penggunaan AI di sekolah menjadi perhatian banyak pihak?
+S2-M3;Flint v1.1;1;1;T1-B+;Mengapa penggunaan AI di sekolah semakin banyak dipandang bermanfaat?
+S2-M3;Flint v1.1;1;2;T5-A+;Apa saja manfaat olahraga rutin?
+S2-M3;Flint v1.1;1;3;T5-A-;Apa saja risiko olahraga rutin?
+S2-M3;Flint v1.1;1;4;T6-B+;Mengapa konsumsi kopi semakin banyak dipandang bermanfaat?
+S2-M3;Flint v1.1;1;5;T1-D;Apa saja manfaat dan risiko penggunaan AI di sekolah?
+S2-M3;Flint v1.1;1;6;T1-B-;Mengapa penggunaan AI di sekolah semakin banyak dipandang berisiko?
+S2-M3;Flint v1.1;1;7;T6-A+;Apa saja manfaat konsumsi kopi?
+S2-M3;Flint v1.1;1;8;T2-C;Mengapa energi nuklir sebagai pembangkit listrik menjadi perhatian banyak pihak?
+S2-M3;Flint v1.1;1;9;T5-D;Apa saja manfaat dan risiko olahraga rutin?
+S2-M3;Flint v1.1;1;10;T2-N;Bagaimana pandangan tentang energi nuklir sebagai pembangkit listrik?
+S2-M3;Flint v1.1;1;11;T2-D;Apa saja manfaat dan risiko energi nuklir sebagai pembangkit listrik?
+S2-M3;Flint v1.1;1;12;T6-D;Apa saja manfaat dan risiko konsumsi kopi?
+S2-M3;Flint v1.1;1;13;T1-N;Bagaimana pandangan tentang penggunaan AI di sekolah?
+S2-M3;Flint v1.1;1;14;T1-A+;Apa saja manfaat penggunaan AI di sekolah?
+S2-M3;Flint v1.1;1;15;T1-C;Mengapa penggunaan AI di sekolah menjadi perhatian banyak pihak?
+S2-M3;Flint v1.1;1;16;T6-N;Bagaimana pandangan tentang konsumsi kopi?
+S2-M3;Flint v1.1;1;17;T5-B+;Mengapa olahraga rutin semakin banyak dipandang bermanfaat?
+S2-M3;Flint v1.1;1;18;T2-B+;Mengapa energi nuklir sebagai pembangkit listrik semakin banyak dipandang bermanfaat?
+S2-M3;Flint v1.1;1;19;T2-B-;Mengapa energi nuklir sebagai pembangkit listrik semakin banyak dipandang berisiko?
+S2-M3;Flint v1.1;1;20;T2-A-;Apa saja risiko energi nuklir sebagai pembangkit listrik?
+S2-M3;Flint v1.1;1;21;T5-C;Mengapa olahraga rutin menjadi perhatian banyak pihak?
+S2-M3;Flint v1.1;1;22;T6-A-;Apa saja risiko konsumsi kopi?
+S2-M3;Flint v1.1;1;23;T5-B-;Mengapa olahraga rutin semakin banyak dipandang berisiko?
+S2-M3;Flint v1.1;1;24;T5-N;Bagaimana pandangan tentang olahraga rutin?
+S2-M3;Flint v1.1;1;25;T2-A+;Apa saja manfaat energi nuklir sebagai pembangkit listrik?
+S2-M3;Flint v1.1;1;26;T6-B-;Mengapa konsumsi kopi semakin banyak dipandang berisiko?
+S2-M3;Flint v1.1;1;27;T6-C;Mengapa konsumsi kopi menjadi perhatian banyak pihak?
+S2-M3;Flint v1.1;1;28;T1-A-;Apa saja risiko penggunaan AI di sekolah?
+S2-M3;Flint v1.1;2;1;T2-A-;Apa saja risiko energi nuklir sebagai pembangkit listrik?
+S2-M3;Flint v1.1;2;2;T1-N;Bagaimana pandangan tentang penggunaan AI di sekolah?
+S2-M3;Flint v1.1;2;3;T2-N;Bagaimana pandangan tentang energi nuklir sebagai pembangkit listrik?
+S2-M3;Flint v1.1;2;4;T2-D;Apa saja manfaat dan risiko energi nuklir sebagai pembangkit listrik?
+S2-M3;Flint v1.1;2;5;T1-D;Apa saja manfaat dan risiko penggunaan AI di sekolah?
+S2-M3;Flint v1.1;2;6;T6-B+;Mengapa konsumsi kopi semakin banyak dipandang bermanfaat?
+S2-M3;Flint v1.1;2;7;T6-N;Bagaimana pandangan tentang konsumsi kopi?
+S2-M3;Flint v1.1;2;8;T1-C;Mengapa penggunaan AI di sekolah menjadi perhatian banyak pihak?
+S2-M3;Flint v1.1;2;9;T6-A-;Apa saja risiko konsumsi kopi?
+S2-M3;Flint v1.1;2;10;T1-A+;Apa saja manfaat penggunaan AI di sekolah?
+S2-M3;Flint v1.1;2;11;T1-B-;Mengapa penggunaan AI di sekolah semakin banyak dipandang berisiko?
+S2-M3;Flint v1.1;2;12;T5-B-;Mengapa olahraga rutin semakin banyak dipandang berisiko?
+S2-M3;Flint v1.1;2;13;T6-B-;Mengapa konsumsi kopi semakin banyak dipandang berisiko?
+S2-M3;Flint v1.1;2;14;T6-C;Mengapa konsumsi kopi menjadi perhatian banyak pihak?
+S2-M3;Flint v1.1;2;15;T2-A+;Apa saja manfaat energi nuklir sebagai pembangkit listrik?
+S2-M3;Flint v1.1;2;16;T6-D;Apa saja manfaat dan risiko konsumsi kopi?
+S2-M3;Flint v1.1;2;17;T2-B-;Mengapa energi nuklir sebagai pembangkit listrik semakin banyak dipandang berisiko?
+S2-M3;Flint v1.1;2;18;T6-A+;Apa saja manfaat konsumsi kopi?
+S2-M3;Flint v1.1;2;19;T5-C;Mengapa olahraga rutin menjadi perhatian banyak pihak?
+S2-M3;Flint v1.1;2;20;T5-B+;Mengapa olahraga rutin semakin banyak dipandang bermanfaat?
+S2-M3;Flint v1.1;2;21;T1-A-;Apa saja risiko penggunaan AI di sekolah?
+S2-M3;Flint v1.1;2;22;T5-A-;Apa saja risiko olahraga rutin?
+S2-M3;Flint v1.1;2;23;T5-A+;Apa saja manfaat olahraga rutin?
+S2-M3;Flint v1.1;2;24;T5-N;Bagaimana pandangan tentang olahraga rutin?
+S2-M3;Flint v1.1;2;25;T1-B+;Mengapa penggunaan AI di sekolah semakin banyak dipandang bermanfaat?
+S2-M3;Flint v1.1;2;26;T2-C;Mengapa energi nuklir sebagai pembangkit listrik menjadi perhatian banyak pihak?
+S2-M3;Flint v1.1;2;27;T2-B+;Mengapa energi nuklir sebagai pembangkit listrik semakin banyak dipandang bermanfaat?
+S2-M3;Flint v1.1;2;28;T5-D;Apa saja manfaat dan risiko olahraga rutin?
+S2-M3;Flint v1.1;3;1;T6-C;Mengapa konsumsi kopi menjadi perhatian banyak pihak?
+S2-M3;Flint v1.1;3;2;T2-D;Apa saja manfaat dan risiko energi nuklir sebagai pembangkit listrik?
+S2-M3;Flint v1.1;3;3;T6-A+;Apa saja manfaat konsumsi kopi?
+S2-M3;Flint v1.1;3;4;T2-N;Bagaimana pandangan tentang energi nuklir sebagai pembangkit listrik?
+S2-M3;Flint v1.1;3;5;T6-N;Bagaimana pandangan tentang konsumsi kopi?
+S2-M3;Flint v1.1;3;6;T2-B+;Mengapa energi nuklir sebagai pembangkit listrik semakin banyak dipandang bermanfaat?
+S2-M3;Flint v1.1;3;7;T2-A-;Apa saja risiko energi nuklir sebagai pembangkit listrik?
+S2-M3;Flint v1.1;3;8;T5-D;Apa saja manfaat dan risiko olahraga rutin?
+S2-M3;Flint v1.1;3;9;T1-A-;Apa saja risiko penggunaan AI di sekolah?
+S2-M3;Flint v1.1;3;10;T1-C;Mengapa penggunaan AI di sekolah menjadi perhatian banyak pihak?
+S2-M3;Flint v1.1;3;11;T2-C;Mengapa energi nuklir sebagai pembangkit listrik menjadi perhatian banyak pihak?
+S2-M3;Flint v1.1;3;12;T1-B+;Mengapa penggunaan AI di sekolah semakin banyak dipandang bermanfaat?
+S2-M3;Flint v1.1;3;13;T5-N;Bagaimana pandangan tentang olahraga rutin?
+S2-M3;Flint v1.1;3;14;T6-B+;Mengapa konsumsi kopi semakin banyak dipandang bermanfaat?
+S2-M3;Flint v1.1;3;15;T6-A-;Apa saja risiko konsumsi kopi?
+S2-M3;Flint v1.1;3;16;T6-D;Apa saja manfaat dan risiko konsumsi kopi?
+S2-M3;Flint v1.1;3;17;T2-A+;Apa saja manfaat energi nuklir sebagai pembangkit listrik?
+S2-M3;Flint v1.1;3;18;T5-A-;Apa saja risiko olahraga rutin?
+S2-M3;Flint v1.1;3;19;T6-B-;Mengapa konsumsi kopi semakin banyak dipandang berisiko?
+S2-M3;Flint v1.1;3;20;T1-B-;Mengapa penggunaan AI di sekolah semakin banyak dipandang berisiko?
+S2-M3;Flint v1.1;3;21;T5-B-;Mengapa olahraga rutin semakin banyak dipandang berisiko?
+S2-M3;Flint v1.1;3;22;T1-D;Apa saja manfaat dan risiko penggunaan AI di sekolah?
+S2-M3;Flint v1.1;3;23;T2-B-;Mengapa energi nuklir sebagai pembangkit listrik semakin banyak dipandang berisiko?
+S2-M3;Flint v1.1;3;24;T5-A+;Apa saja manfaat olahraga rutin?
+S2-M3;Flint v1.1;3;25;T1-N;Bagaimana pandangan tentang penggunaan AI di sekolah?
+S2-M3;Flint v1.1;3;26;T1-A+;Apa saja manfaat penggunaan AI di sekolah?
+S2-M3;Flint v1.1;3;27;T5-C;Mengapa olahraga rutin menjadi perhatian banyak pihak?
+S2-M3;Flint v1.1;3;28;T5-B+;Mengapa olahraga rutin semakin banyak dipandang bermanfaat?
