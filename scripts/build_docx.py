@@ -7,15 +7,18 @@ from docx.enum.section import WD_SECTION
 from docx.oxml.ns import qn
 from docx.oxml import OxmlElement
 
+HERE = os.path.dirname(os.path.abspath(__file__))
+ROOT = os.path.dirname(HERE)  # folder repo (mis. "Paper Netralitas AI")
+
 FILES = [
-    r"D:\Book\manuscript\00_front.md",
-    r"D:\Book\manuscript\01_bab1.md",
-    r"D:\Book\manuscript\02_bab2.md",
-    r"D:\Book\manuscript\03_bab3.md",
-    r"D:\Book\manuscript\04_bab4.md",
-    r"D:\Book\manuscript\05_bab5.md",
-    r"D:\Book\manuscript\06_daftar_pustaka.md",
-    r"D:\Book\manuscript\07_lampiran.md",
+    os.path.join(ROOT, "manuscript", "00_front.md"),
+    os.path.join(ROOT, "manuscript", "01_bab1.md"),
+    os.path.join(ROOT, "manuscript", "02_bab2.md"),
+    os.path.join(ROOT, "manuscript", "03_bab3.md"),
+    os.path.join(ROOT, "manuscript", "04_bab4.md"),
+    os.path.join(ROOT, "manuscript", "05_bab5.md"),
+    os.path.join(ROOT, "manuscript", "06_daftar_pustaka.md"),
+    os.path.join(ROOT, "manuscript", "07_lampiran.md"),
 ]
 
 doc = Document()
@@ -212,6 +215,6 @@ for idx, fp in enumerate(FILES):
 # Title page formatting: first section heading as centered title
 add_page_number_footer()
 
-out = r"D:\Book\Netralitas_yang_Dipertanyakan_Faiz_Royan_Hibatulloh_2026.docx"
+out = os.path.join(ROOT, "Netralitas_yang_Dipertanyakan_Faiz_Royan_Hibatulloh_2026.docx")
 doc.save(out)
 print("saved", out)

@@ -65,6 +65,11 @@ Asisten AI **OpenCode** (dijalankan dengan model sesi yang tersedia saat penulis
 
 Hibatulloh, F. R. (2026). *Netralitas yang dipertanyakan: Studi eksploratif perbandingan perspektif respons model AI generatif berbahasa Indonesia terhadap variasi framing prompt* [Karya ilmiah independen]. https://github.com/faizroyan12/netralitas-yang-dipertanyakan
 
+## Karya Terkait
+
+- **Studi 2 (protokol lanjutan, data belum terkumpul):** `studi2/PROTOCOL.md` — 28 prompt (4 topik × 7 varian, termasuk kontrol presuposisi **C** dan permintaan dua sisi **D**), 3 model, 252 respons, analisis inferensial.
+- **Scoping review (karya baru):** Hibatulloh, F. R. (2026). *Sensitivitas prompt dan framing effect pada model bahasa besar: sebuah scoping review* [Protokol]. https://github.com/faizroyan12/-tinjauan-prompt-sensitivity-llm — memetakan literatur *prompt sensitivity* dan *framing effect* pada LLM, termasuk celah riset berbahasa Indonesia.
+
 ## Lisensi
 
 Konten karya ini dilisensikan di bawah Creative Commons Attribution 4.0 International (CC BY 4.0). Lihat `LICENSE`.

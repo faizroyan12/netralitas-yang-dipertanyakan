@@ -42,6 +42,14 @@ Generative AI models tend to answer within the frame set by the question, yet ho
 4. BAB IV Hasil dan Pembahasan
 5. BAB V Simpulan, Implikasi, dan Saran
 6. Daftar Pustaka
-7. Lampiran A — Daftar Prompt dan Pembungkus Prompt
-8. Lampiran B — Skor Rubrik per Respons (N = 60)
-9. Lampiran C — Teks Lengkap Respons (N = 60)
+7. Lampiran A - Daftar Prompt dan Pembungkus Prompt
+8. Lampiran B - Skor Rubrik per Respons (N = 60)
+9. Lampiran C - Teks Lengkap Respons (N = 60)
+
+---
+
+## Karya Terkait
+
+**Studi 2 (protokol lanjutan).** Perluasan Studi 1 yang sedang disiapkan: 28 prompt (4 topik × 7 varian framing — termasuk varian **C**, kontrol presuposisi tanpa arah nilai, dan varian **D**, permintaan dua sisi eksplisit), 3 model, 3 ulangan, 252 respons, dengan analisis inferensial. Instrumen dan protokol tersedia di folder `studi2/` repositori ini; pengumpulan data belum dijalankan. Protokol lengkap: `studi2/PROTOCOL.md`.
+
+**Scoping review.** Tinjauan literatur tentang *prompt sensitivity* dan *framing effect* pada model bahasa besar, termasuk celah penelitian untuk bahasa Indonesia: Hibatulloh, F. R. (2026), *Sensitivitas prompt dan framing effect pada model bahasa besar: sebuah scoping review* [Protokol]. https://github.com/faizroyan12/-tinjauan-prompt-sensitivity-llm
